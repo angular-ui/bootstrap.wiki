@@ -35,11 +35,13 @@ where the set of supported options would be (general idea would be to mimic Angu
 * `resolve` - resolve section, as in AngularJS routes
 * `display` - a set of display options:
   * `backdrop` - Includes a modal-backdrop element. Alternatively, specify static for a backdrop which doesn't close the modal on click.
+  * `backdropClick` - Indicates whether the dialog should be closable by clicking the backdrop area, defaults to true
+  * `keyboard` - Indicates whether the dialog should be closable by hitting the ESC key, defaults to true
 
 The simpleifed version would take the form:
 ```javascript
 $modal.open(templateUrl, controller, resolveSection);
 ```
 #### $dialog API
-
+The idea here is to use the `$modal` service to create highier-level, easier to use dialogs, offering the same functionality as the built-in JavaScript ones: http://www.tutorialspoint.com/javascript/javascript_dialog_boxes.htm
 ### Implementation
