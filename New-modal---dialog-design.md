@@ -11,7 +11,7 @@ There current API it is not very intuitive as it requires 2 function calls to op
 var d = $dialog.dialog({modalFade: false, resolve: {item: function(){ return angular.copy(item); } }});
 d.open('dialogs/item-editor.html', 'EditItemController');
 ```
-This is not only verbose but also confuses people - it is not evident where to pass which arguments (https://github.com/angular-ui/bootstrap/issues/170). Worse yet, this design contributes to watches leak as the open/close semantics is not clear (https://github.com/angular-ui/bootstrap/pull/232).
+This is not only verbose but also confuses people - it is not evident where to pass which arguments (https://github.com/angular-ui/bootstrap/issues/170). Worse yet, this design contributes to watches leak as the open/close semantics is not clear (https://github.com/angular-ui/bootstrap/pull/232). On top of this the chain of 2 methods make mocking for unit tests more difficult that it could be with just one method call.
 
 Then, the current `$dialog` service has 2 responsibilities: opening generic dialogs and message boxes. We could split this into 2 separate services (https://github.com/angular-ui/bootstrap/issues/175).
 ### Implementation
