@@ -53,7 +53,4 @@ The alert directive creates a new isolated scope. In AngularJS one DOM element c
   <alert type="'error'">Alert with directive</alert>
 </div>
 ```
-While we do agree that this behavior (and the associated work-around) is not very intuitive, this is one of the problems that needs to be fixed in the AngularJS itself, see: https://github.com/angular/angular.js/issues/2500
-
-### Dropdowns only go down. 
-  How can I make a dropdown that goes up (for example for a menu at the bottom of the page)
+While we do agree that this behaviour (and the associated work-around) is not very intuitive, this is one of the problems that needs to be fixed in the AngularJS itself, see: https://github.com/angular/angular.js/issues/2500
