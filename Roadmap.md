@@ -18,6 +18,7 @@ This release is optional / depending on the situation at that moment. Perhaps th
 
 ## 1.0
 
+Most anticipated part if `1.0` might be **prefixes**. All directives will have appropriate prefixes. 
 Nothing concrete about 1.0 yet but at least we have our eye on the target. A full blown stable 1.0 release is on the horizon. This release will be discussed next meeting.
 
 ## 2.0
