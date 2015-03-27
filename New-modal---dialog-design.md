@@ -1,1 +1,0 @@
-Discussion moved to https://gist.github.com/ajoslin/5477996
