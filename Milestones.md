@@ -1,5 +1,12 @@
 > This roadmap will be updated regularly when the project advances.
 
+#### Standalone milestones
+
+ - The __Backlog__ milestone is nice to haves
+ - The __Purgatory__ milestone is *"Good luck getting that in"*
+
+-----
+
 ## 0.13.0
 
 First release on the list. It will only focus on full AngularJS 1.3 compatibility. We will also be dropping Angular 1.2 support as of this release.
