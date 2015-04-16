@@ -5,4 +5,4 @@
 - [Meeting minutes](https://github.com/angular-ui/bootstrap/wiki/Meeting-minutes)
 - [Project Philosophy](https://github.com/angular-ui/bootstrap/wiki/Project-Philosophy)
 - [Development](https://github.com/angular-ui/bootstrap/wiki/Development)
-- [Roadmap](https://github.com/angular-ui/bootstrap/wiki/Roadmap)
+- [Milestones](https://github.com/angular-ui/bootstrap/wiki/Milestones)
