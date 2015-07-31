@@ -38,19 +38,3 @@ Currently the best option of working around this problem is to prefix an express
 ```html
 <input type="text" tooltip="Tooltip on foo" ng-model="$parent.fooModel">
 ```
-
-### ng-show / ng-hide doesn't work with the alert directive
-
-The alert directive creates a new isolated scope. In AngularJS one DOM element can have only one scope attached to it so the ng-hide gets "locked" in an isolated scope. You can easily work-around it by doing one of the following:
-
-* prefix `ng-show` / `ng-hide` expression with `$parent`:
-```html
-<alert ng-hide="$parent.hideAlerts" type="'error'">Alert with directive</alert>
-```
-* wrap an alert into a separate `div`:
-```html
-<div ng-hide="hideAlerts" >
-  <alert type="'error'">Alert with directive</alert>
-</div>
-```
-While we do agree that this behaviour (and the associated work-around) is not very intuitive, this is one of the problems that needs to be fixed in the AngularJS itself, see: https://github.com/angular/angular.js/issues/2500
