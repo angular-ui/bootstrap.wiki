@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/angular-ui/bootstrap/wiki)
 - [FAQ](https://github.com/angular-ui/bootstrap/wiki/FAQ)
+- [Prefixes migration guide](https://github.com/angular-ui/bootstrap/wiki/Migration-guide-for-prefixes)
 - [Meeting minutes](https://github.com/angular-ui/bootstrap/wiki/Meeting-minutes)
 - [Project Philosophy](https://github.com/angular-ui/bootstrap/wiki/Project-Philosophy)
 - [Development](https://github.com/angular-ui/bootstrap/wiki/Development)
