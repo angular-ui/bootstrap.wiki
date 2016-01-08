@@ -42,6 +42,9 @@ For release 0.14.0 we prefixed all our components. I will expose in here the cha
 * Change: `dropdown-toggle` for `uib-dropdown-toggle`.
 * Change: The class `dropdown-menu` for `uib-dropdown-menu`.
 * Change: `keyboard-nav` for `uib-keyboard-nav`.
+* Change: `dropdown` class to attribute.
+* Change `dropdown-toggle` class to attribute.
+* Change: `dropdown-menu` class to attribute.
 
 ### Modal
 
@@ -90,6 +93,7 @@ For release 0.14.0 we prefixed all our components. I will expose in here the cha
 ### Typeahead
 
 * Change: `typeahead` for `uib-typeahead`.
+* Change: `typeahead-highlight` for `uib-typeahead-highlight`.
 * Change: `typeahead-match` for `uib-typeahead-match`.
 
 
