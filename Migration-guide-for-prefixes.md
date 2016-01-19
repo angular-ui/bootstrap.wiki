@@ -47,6 +47,7 @@ For release 0.14.0 we prefixed all our components. I will expose in here the cha
 ### Modal
 
 * Change: `$modal` for `$uibModal`.
+* Change: `modal-transclude` for `uib-modal-transclude`
 
 ### Pagination
 
