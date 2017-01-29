@@ -28,7 +28,7 @@ For release 0.14.0 we prefixed all our components. I will expose in here the cha
 
 ### Dateparser
 
-* Change: `dateParser` for `UibDateParser`.
+* Change: `dateParser` for `uibDateParser`.
 
 ### Datepicker
 
